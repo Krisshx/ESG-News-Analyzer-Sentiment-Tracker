@@ -1,0 +1,155 @@
+.article-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-left: 4px solid #667eea;
+}
+
+.article-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.article-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.article-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.article-date {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.article-description {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.category-tag {
+  background-color: #ede9fe;
+  color: #6d28d9;
+}
+
+.sentiment-tag {
+  color: white;
+}
+
+.score-tag {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.article-summary {
+  background-color: #f0f9ff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 3px solid #0ea5e9;
+}
+
+.article-summary h4 {
+  color: #0369a1;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.article-summary p {
+  color: #06b6d4;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.key-points {
+  background-color: #f9fce4;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 3px solid #84cc16;
+}
+
+.key-points h4 {
+  color: #65a30d;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.key-points ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.key-points li {
+  color: #65a30d;
+  font-size: 0.9rem;
+  padding: 0.25rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.key-points li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+}
+
+.article-source {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  font-style: italic;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .article-card {
+    padding: 1rem;
+  }
+
+  .article-header {
+    flex-direction: column;
+  }
+
+  .article-title {
+    font-size: 1.1rem;
+  }
+
+  .article-tags {
+    gap: 0.5rem;
+  }
+
+  .tag {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
