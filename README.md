@@ -1,10 +1,10 @@
 # ESG News Analyzer & Sentiment Tracker
 
-## 🌍 Project Overview
+## Project Overview
 
 A comprehensive web application that aggregates ESG-related news about companies and uses AI to analyze sentiment and categorize issues into Environmental, Social, or Governance categories.
 
-## ✨ Features
+## Features
 
 ### 1. **Company Search & News Aggregation**
 - Search for companies by name in real-time
@@ -43,7 +43,7 @@ A comprehensive web application that aggregates ESG-related news about companies
 - Smooth animations and transitions
 - Accessibility features
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Framework**: Express.js (Node.js)
@@ -64,7 +64,7 @@ A comprehensive web application that aggregates ESG-related news about companies
 - **Database**: MongoDB (Local or Cloud)
 - **Version Control**: Git & GitHub
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Assignment_2/
@@ -113,10 +113,9 @@ Assignment_2/
 │   ├── package.json
 │   └── .gitignore
 ├── README.md
-└── HOW_TO_RUN.md
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js (v14 or higher)
@@ -154,7 +153,7 @@ Assignment_2/
    npm run seed
    ```
 
-## 📊 API Endpoints
+## API Endpoints
 
 ### Companies
 - `GET /api/companies` - Get all companies
@@ -197,7 +196,7 @@ Automatically categorizes articles into:
 ### Summary Generation
 Generates concise 2-3 sentence summaries with key points extracted
 
-## 📱 Pages & Features
+## Pages & Features
 
 ### 1. **Home Page**
 - Hero section with project overview
@@ -227,7 +226,7 @@ Generates concise 2-3 sentence summaries with key points extracted
 - Trending topics with frequency
 - Sentiment breakdown visualization
 
-## 🎨 Design Highlights
+## Design Highlights
 
 - **Gradient Theme**: Purple gradient (667eea to 764ba2)
 - **Color Scheme**:
@@ -242,7 +241,7 @@ Generates concise 2-3 sentence summaries with key points extracted
   - Tablet: 768px - 1199px
   - Mobile: < 768px
 
-## 🔧 Environment Variables
+## Environment Variables
 
 ### Backend (.env)
 ```
@@ -256,7 +255,7 @@ JWT_SECRET=your_jwt_secret_here
 ### Frontend
 - API base URL: http://localhost:5000/api
 
-## 📦 Sample Companies
+## Sample Companies
 
 The application includes mock data for these companies:
 - Tesla
@@ -270,7 +269,7 @@ The application includes mock data for these companies:
 - Google
 - Walmart
 
-## 🎯 Key Achievements
+## Key Achievements
 
 ✅ **AI-Powered Analysis**: Real-time sentiment analysis and ESG categorization using OpenAI
 ✅ **Comprehensive Dashboard**: Multiple visualization types for data exploration
@@ -281,7 +280,7 @@ The application includes mock data for these companies:
 ✅ **Clean Architecture**: Modular code with clear separation of concerns
 ✅ **Error Handling**: Fallback mechanisms for API failures
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - Email alerts for significant ESG events
 - Watch list for tracking specific companies
@@ -292,14 +291,3 @@ The application includes mock data for these companies:
 - Real-time WebSocket updates
 - Multi-language support
 
-## 📝 License
-
-MIT License - Feel free to use this project for educational purposes.
-
-## 👨‍💻 Author
-
-Created as part of PlantSustech Assessment 2
-
----
-
-**Note**: Make sure to add your OpenAI API key to the `.env` file before running the application. The application will gracefully handle API failures with fallback responses.
